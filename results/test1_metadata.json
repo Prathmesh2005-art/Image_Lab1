@@ -1,0 +1,15 @@
+{
+  "original_file": "test1.jpg",
+  "binary_file": "test1_200x200_1bit.bin",
+  "resolution": [
+    200,
+    200
+  ],
+  "bit_depth": 1,
+  "levels": 2,
+  "header_binary": "00000100",
+  "header_hex": "04",
+  "file_size_bytes": 40005,
+  "spatial_index": 1,
+  "intensity_index": 0
+}

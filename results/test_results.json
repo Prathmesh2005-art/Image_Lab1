@@ -1,0 +1,146 @@
+[
+  {
+    "resolution": "100x100",
+    "bit_depth": 1,
+    "levels": 2,
+    "file_size": 10005,
+    "binary_file": "test_100x100_1bit.bin",
+    "preview": "test_100x100_1bit.png",
+    "header": "00000000"
+  },
+  {
+    "resolution": "100x100",
+    "bit_depth": 2,
+    "levels": 4,
+    "file_size": 10005,
+    "binary_file": "test_100x100_2bit.bin",
+    "preview": "test_100x100_2bit.png",
+    "header": "00000001"
+  },
+  {
+    "resolution": "100x100",
+    "bit_depth": 4,
+    "levels": 16,
+    "file_size": 10005,
+    "binary_file": "test_100x100_4bit.bin",
+    "preview": "test_100x100_4bit.png",
+    "header": "00000010"
+  },
+  {
+    "resolution": "100x100",
+    "bit_depth": 8,
+    "levels": 256,
+    "file_size": 10005,
+    "binary_file": "test_100x100_8bit.bin",
+    "preview": "test_100x100_8bit.png",
+    "header": "00000011"
+  },
+  {
+    "resolution": "200x200",
+    "bit_depth": 1,
+    "levels": 2,
+    "file_size": 40005,
+    "binary_file": "test_200x200_1bit.bin",
+    "preview": "test_200x200_1bit.png",
+    "header": "00000100"
+  },
+  {
+    "resolution": "200x200",
+    "bit_depth": 2,
+    "levels": 4,
+    "file_size": 40005,
+    "binary_file": "test_200x200_2bit.bin",
+    "preview": "test_200x200_2bit.png",
+    "header": "00000101"
+  },
+  {
+    "resolution": "200x200",
+    "bit_depth": 4,
+    "levels": 16,
+    "file_size": 40005,
+    "binary_file": "test_200x200_4bit.bin",
+    "preview": "test_200x200_4bit.png",
+    "header": "00000110"
+  },
+  {
+    "resolution": "200x200",
+    "bit_depth": 8,
+    "levels": 256,
+    "file_size": 40005,
+    "binary_file": "test_200x200_8bit.bin",
+    "preview": "test_200x200_8bit.png",
+    "header": "00000111"
+  },
+  {
+    "resolution": "400x400",
+    "bit_depth": 1,
+    "levels": 2,
+    "file_size": 160005,
+    "binary_file": "test_400x400_1bit.bin",
+    "preview": "test_400x400_1bit.png",
+    "header": "00001000"
+  },
+  {
+    "resolution": "400x400",
+    "bit_depth": 2,
+    "levels": 4,
+    "file_size": 160005,
+    "binary_file": "test_400x400_2bit.bin",
+    "preview": "test_400x400_2bit.png",
+    "header": "00001001"
+  },
+  {
+    "resolution": "400x400",
+    "bit_depth": 4,
+    "levels": 16,
+    "file_size": 160005,
+    "binary_file": "test_400x400_4bit.bin",
+    "preview": "test_400x400_4bit.png",
+    "header": "00001010"
+  },
+  {
+    "resolution": "400x400",
+    "bit_depth": 8,
+    "levels": 256,
+    "file_size": 160005,
+    "binary_file": "test_400x400_8bit.bin",
+    "preview": "test_400x400_8bit.png",
+    "header": "00001011"
+  },
+  {
+    "resolution": "800x800",
+    "bit_depth": 1,
+    "levels": 2,
+    "file_size": 640005,
+    "binary_file": "test_800x800_1bit.bin",
+    "preview": "test_800x800_1bit.png",
+    "header": "00001100"
+  },
+  {
+    "resolution": "800x800",
+    "bit_depth": 2,
+    "levels": 4,
+    "file_size": 640005,
+    "binary_file": "test_800x800_2bit.bin",
+    "preview": "test_800x800_2bit.png",
+    "header": "00001101"
+  },
+  {
+    "resolution": "800x800",
+    "bit_depth": 4,
+    "levels": 16,
+    "file_size": 640005,
+    "binary_file": "test_800x800_4bit.bin",
+    "preview": "test_800x800_4bit.png",
+    "header": "00001110"
+  },
+  {
+    "resolution": "800x800",
+    "bit_depth": 8,
+    "levels": 256,
+    "file_size": 640005,
+    "binary_file": "test_800x800_8bit.bin",
+    "preview": "test_800x800_8bit.png",
+    "header": "00001111"
+  }
+]
